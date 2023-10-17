@@ -40,7 +40,7 @@
     7. Muting Tracks
     8. Moving Tracks
     9. Latching Tracks
-3. [Note Editor](NoteEditor#3-note-editor)
+3. [Note Editor](Note-Editor#3-note-editor)
     1. [Pattern Stencils](#31-pattern-stencils)
     2. [Moving Notes](#32-moving-notes)
     3. [Changing Note Length](#33-changing-note-length)
